@@ -20,7 +20,7 @@ if __name__ == "__main__":
     backend_thread = threading.Thread(target=run_backend_server, daemon=True)
     backend_thread.start()
 
-    time.sleep(2)  # give the server a moment to start
+    time.sleep(5)  # give the server a moment to start
 
     watcher_thread = threading.Thread(target=start_watching, daemon=True)
     watcher_thread.start()
